@@ -104,124 +104,83 @@ CREATE TABLE Table_Name (
 ```
 
 **Question 1**
---
--- Paste Question 1 here
+<img width="1217" height="451" alt="image" src="https://github.com/user-attachments/assets/c22a13cf-11c2-4fd9-9296-944f80d4583c" />
 
-```sql
--- Paste your SQL code below for Question 1
-```
 
 **Output:**
 
-![Output1](output.png)
+<img width="1182" height="242" alt="image" src="https://github.com/user-attachments/assets/b362361e-4ea5-46a3-be44-d95d8f2dc78c" />
 
 **Question 2**
----
--- Paste Question 2 here
+<img width="1180" height="451" alt="image" src="https://github.com/user-attachments/assets/c8d06a9f-0dff-4df1-b2a7-ceaff4403736" />
 
-```sql
--- Paste your SQL code below for Question 2
-```
 
 **Output:**
 
-![Output2](output.png)
+<img width="1197" height="267" alt="image" src="https://github.com/user-attachments/assets/61eb3eab-4ce3-47f3-8af8-8c1ccc286da2" />
 
 **Question 3**
----
--- Paste Question 3 here
+<img width="1235" height="712" alt="image" src="https://github.com/user-attachments/assets/c1f2eadd-be33-4475-9a1c-bdbcad7b5004" />
 
-```sql
--- Paste your SQL code below for Question 3
-```
 
 **Output:**
 
-![Output3](output.png)
+<img width="1225" height="427" alt="image" src="https://github.com/user-attachments/assets/e19686c8-5661-41c0-83b1-d7cac2c344d4" />
 
 **Question 4**
----
--- Paste Question 4 here
+<img width="1258" height="617" alt="image" src="https://github.com/user-attachments/assets/c5582f18-c614-4745-9156-eac036014797" />
 
-```sql
--- Paste your SQL code below for Question 4
-```
 
 **Output:**
 
-![Output4](output.png)
+<img width="1188" height="355" alt="image" src="https://github.com/user-attachments/assets/f04ed08c-e50a-4f90-a397-3452a683e88a" />
 
 **Question 5**
----
--- Paste Question 5 here
+<img width="1240" height="701" alt="image" src="https://github.com/user-attachments/assets/a2154b13-df53-415c-a1c8-c9d285923b6b" />
 
-```sql
--- Paste your SQL code below for Question 5
-```
 
 **Output:**
 
-![Output5](output.png)
+<img width="1177" height="280" alt="image" src="https://github.com/user-attachments/assets/0144bbee-9649-4c5b-a367-43df1b90524e" />
 
 **Question 6**
----
--- Paste Question 6 here
+<img width="1211" height="787" alt="image" src="https://github.com/user-attachments/assets/00e67507-cdcf-4652-ab51-3cba8a0426d0" />
 
-```sql
--- Paste your SQL code below for Question 6
-```
 
 **Output:**
 
-![Output6](output.png)
+<img width="1182" height="267" alt="image" src="https://github.com/user-attachments/assets/bf88c5d4-5051-498b-b54a-d8f7e3db8521" />
 
 **Question 7**
----
--- Paste Question 7 here
-
-```sql
--- Paste your SQL code below for Question 7
-```
+<img width="937" height="722" alt="image" src="https://github.com/user-attachments/assets/5b9ee522-e3d6-42e5-97a1-a83afaeefa96" />
 
 **Output:**
 
-![Output7](output.png)
+<img width="1177" height="273" alt="image" src="https://github.com/user-attachments/assets/ba90c867-6798-42bf-939e-3248f80a05c8" />
 
 **Question 8**
----
--- Paste Question 8 here
+<img width="1227" height="592" alt="image" src="https://github.com/user-attachments/assets/de7401c9-6981-49e1-9d40-6e3894a1bce1" />
 
-```sql
--- Paste your SQL code below for Question 8
-```
 
 **Output:**
 
-![Output8](output.png)
+<img width="1182" height="343" alt="image" src="https://github.com/user-attachments/assets/418b8684-e513-4204-baed-c8f7e2343699" />
 
 **Question 9**
----
--- Paste Question 9 here
+<img width="1118" height="732" alt="image" src="https://github.com/user-attachments/assets/e601ab26-26ab-4a03-88c1-181b0942aef3" />
 
-```sql
--- Paste your SQL code below for Question 9
-```
 
 **Output:**
 
-![Output9](output.png)
+<img width="1182" height="352" alt="image" src="https://github.com/user-attachments/assets/9254a79e-ba87-4015-9421-15f768296efe" />
 
 **Question 10**
----
--- Paste Question 10 here
-
-```sql
--- Paste your SQL code below for Question 10
-```
+<img width="1237" height="821" alt="image" src="https://github.com/user-attachments/assets/1643f7b2-6004-492d-82ba-f948716e4f27" />
 
 **Output:**
 
-![Output10](output.png)
+
+<img width="940" height="272" alt="image" src="https://github.com/user-attachments/assets/2264e09c-0bc9-4ba6-a761-f93ef6ae40c7" />
 
 
 ## RESULT
